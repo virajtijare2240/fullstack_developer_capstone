@@ -1,4 +1,97 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Contact Us | Cars Dealership</title><link rel="stylesheet" href="/static/dealership/site.css"></head>
-<body><nav class="nav"><a class="brand" href="/">Cars Dealership</a><div><a href="/">Home</a><a href="/about/">About Us</a><a href="/contact/" aria-current="page">Contact Us</a></div></nav>
-<main><section class="hero"><p class="eyebrow">WE'RE HERE TO HELP</p><h1>Contact Us</h1><p>Reach our customer care team for dealership, review, and general enquiries.</p></section><div class="dealer pad contact"><h2>Customer Care</h2><p><b>Email:</b> support@carsdealership.example</p><p><b>Phone:</b> +1 (800) 555-0148</p><p><b>Office:</b> 100 Market Street, Chicago, IL, USA</p><p><b>Hours:</b> Monday–Friday, 9:00 AM–6:00 PM Central Time</p></div></main></body></html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Cars Dealership</title>
+
+    <link rel="stylesheet" href="/static/dealership/site.css">
+
+    <style>
+        .contact-images {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .contact-images img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .contact-details {
+            background: white;
+            padding: 25px;
+            border-radius: 14px;
+            max-width: 750px;
+            box-shadow: 0 6px 22px #102a4310;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="nav">
+        <a class="brand" href="/">Cars Dealership</a>
+        <div>
+            <a href="/">Home</a>
+            <a href="/about/">About Us</a>
+            <a href="/contact/" aria-current="page">Contact Us</a>
+        </div>
+    </nav>
+
+    <main>
+
+        <section class="hero">
+            <p class="eyebrow">WE'RE HERE TO HELP</p>
+            <h1>Contact Us</h1>
+            <p>
+                Have questions about dealerships, customer reviews,
+                or our services? Our customer care team is ready to help.
+            </p>
+        </section>
+
+        <div class="contact-images">
+            <img
+                src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=900"
+                alt="Customer support team working together">
+
+            <img
+                src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=900"
+                alt="Modern customer service office">
+        </div>
+
+        <section class="contact-details">
+            <h2>Customer Care</h2>
+
+            <p><strong>Email:</strong>
+                <a href="mailto:support@carsdealership.example">
+                    support@carsdealership.example
+                </a>
+            </p>
+
+            <p><strong>Phone:</strong>
+                +1 (800) 555-0148
+            </p>
+
+            <p><strong>Office:</strong>
+                100 Market Street, Chicago, IL, USA
+            </p>
+
+            <p><strong>Hours:</strong>
+                Monday–Friday, 9:00 AM–6:00 PM Central Time
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Cars Dealership. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
