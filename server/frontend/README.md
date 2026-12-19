@@ -1,0 +1,1 @@
+This directory mirrors the frontend paths explicitly requested by the capstone rubric (`server/frontend/static/About.html`, `Contact.html`, and `server/frontend/src/components/Register/Register.jsx`). The runnable Vite frontend is in the top-level `frontend/` directory; keep these rubric-path copies synchronized when editing the registration component or static pages.
