@@ -1,0 +1,56 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ dealer.name }} | Cars Dealership</title>
+    <link rel="stylesheet" href="{% static 'dealership/site.css' %}">
+</head>
+<body>
+    <nav class="nav">
+        <a class="brand" href="/">Cars Dealership</a>
+        <div>
+            <a href="/">Home</a>
+            <a href="/about/">About Us</a>
+            <a href="/contact/">Contact Us</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h1>{{ dealer.name }}</h1>
+
+        <section class="dealer">
+            <div class="pad">
+                <p><strong>Location:</strong> {{ dealer.city }}, {{ dealer.state }}</p>
+                <p><strong>Address:</strong> {{ dealer.address }}</p>
+                <p><strong>Phone:</strong> {{ dealer.phone }}</p>
+                <p><strong>Email:</strong> {{ dealer.email }}</p>
+            </div>
+        </section>
+
+        <h2>Customer Reviews</h2>
+
+        {% for review in reviews %}
+            <article class="dealer">
+                <div class="pad">
+                    <strong>{{ review.name }}</strong>
+                    <p>{{ review.review }}</p>
+                    <small>{{ review.created_at }}</small>
+                </div>
+            </article>
+        {% empty %}
+            <p>No reviews yet.</p>
+        {% endfor %}
+
+        <p>
+            <a href="{% url 'review_create' dealer.id %}">
+                Post a Review
+            </a>
+        </p>
+
+        <p><a href="/">Back to Dealers</a></p>
+    </main>
+</body>
+</html>
