@@ -1,7 +1,13 @@
-# Cars Dealership – Full-stack Capstone (VS Code)
+# fullstack_developer_capstone
 
-A local-first Django + Django REST Framework + React starter aligned to the 28-task Cars Dealership capstone rubric.
+## Repository Name
+fullstack_developer_capstone
 
+## Project Name
+fullstack_developer_capstone
+
+## Description
+A full-stack Cars Dealership application developed using Django, Django REST Framework, React, and REST APIs.
 ## Stack
 - Django 5.2, Django REST Framework, SQLite
 - React + Vite
